@@ -8,12 +8,12 @@ LX Music Desktop 第三方界面美化项目，采用炭黑、深灰与薄荷绿
 
 ## 📥 下载
 
-**最新版本：v1.2.0**
+**最新版本：v1.2.1**
 
-[⬇️ 下载 LX Music Fluent Dark v1.2.0](https://github.com/mousensei/LX-Music-Fluent/releases/latest)
+[⬇️ 下载 LX Music Fluent Dark v1.2.1](https://github.com/mousensei/LX-Music-Fluent/releases/latest)
 
 适用平台：Windows  
-基础软件：LX Music Desktop 2.12.6
+基础软件：LX Music Desktop 2.12.7
 
 ## 📸 界面预览
 
@@ -68,6 +68,10 @@ LX Music Desktop 第三方界面美化项目，采用炭黑、深灰与薄荷绿
 
 ## 📋 更新日志
 
+### v1.2.1
+
+- 适配 LX Music Desktop 2.12.7（Windows）。
+
 ### v1.1.0
 
 - 优化多个页面的整体视觉效果。
@@ -87,7 +91,7 @@ LX Music Desktop 第三方界面美化项目，采用炭黑、深灰与薄荷绿
 ## ⚠️ 注意事项
 
 - 本项目为第三方 UI 美化项目，与 LX Music 官方无关。
-- 目前适用于 LX Music Desktop 2.12.6（Windows）。
+- 目前适用于 LX Music Desktop 2.12.7（Windows）。
 - 不保证兼容其他软件版本。
 - 软件更新可能覆盖美化文件。
 - 替换前请务必备份原版 `app.asar`。
