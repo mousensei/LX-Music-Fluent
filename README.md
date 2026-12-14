@@ -8,9 +8,9 @@ LX Music Desktop 第三方界面美化项目，采用炭黑、深灰与薄荷绿
 
 ## 📥 下载
 
-**最新版本：v1.2.1**
+**最新版本：v1.2.2**
 
-[⬇️ 下载 LX Music Fluent Dark v1.2.1](https://github.com/mousensei/LX-Music-Fluent/releases/latest)
+[⬇️ 下载 LX Music Fluent Dark v1.2.2](https://github.com/mousensei/LX-Music-Fluent/releases/latest)
 
 适用平台：Windows  
 基础软件：LX Music Desktop 2.12.7
@@ -67,6 +67,16 @@ LX Music Desktop 第三方界面美化项目，采用炭黑、深灰与薄荷绿
 4. 重新启动软件。
 
 ## 📋 更新日志
+
+### v1.2.2
+
+- 适配 LX Music Desktop 2.12.7（Windows），进一步整合优化样式与运行时性能。
+- 侧边栏「设置」入口沉底并添加分隔线与主导航区隔，选中胶囊指示器同步对齐。
+- 抬升搜索联想下拉框的浮层明度与顶边高光，修复顶栏搜索输入不弹出联想提示的问题。
+- 优化自定义 Tooltip 手感，连续划过相邻图标时支持预热瞬时切换。
+- 优化 Windows 横屏无框桌面歌词：悬停光标改为抓取手势，未锁定悬停时淡入轻量衬底与顶部纯图标控制胶囊（上一首 / 播放暂停 / 下一首 / 锁定），强化双层柔和文字阴影以提升浅色背景可读性。
+
+[查看完整发布说明](https://github.com/mousensei/LX-Music-Fluent/releases/tag/v1.2.2)
 
 ### v1.2.1
 
